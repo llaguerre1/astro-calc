@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b1d3a;
+    color: white;
+    text-align: center;
+    margin-top: 50px;
+}
+
+input,
+select,
+button {
+    padding: 10px;
+    margin: 10px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #994caf;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5c45a0;
+}
+
+#output {
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
